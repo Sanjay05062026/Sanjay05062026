@@ -68,10 +68,11 @@
 </p>
 
 <details>
-<summary><b>📂 All works (6 public repos, newest first)</b></summary>
+<summary><b>📂 All works (7 public repos, newest first)</b></summary>
 
 | Repo | What it is | Language | Updated |
 |---|---|---|---|
+| [Dynamic_Island](https://github.com/Sanjay05062026/Dynamic_Island) |  | - | 2026-11-29 |
 | [LEFTY](https://github.com/Sanjay05062026/LEFTY) | Press Ctrl+Space in any app, say what you want, and Lefty either points at each step for you or clicks and… | JavaScript | 2026-11-20 |
 | [MINI_PROJECTS](https://github.com/Sanjay05062026/MINI_PROJECTS) ⭐1 | Where it started: Hangman, Rock-Paper-Scissors and a secure Password Generator built with Python's secrets… | Python | 2026-11-20 |
 | [Crowd-Management-System](https://github.com/Sanjay05062026/Crowd-Management-System) | Venue security console: 2×2 CCTV wall, YOLO head counting, crowd-flow prediction, VIP face recognition and a… | Python | 2026-11-19 |
